@@ -1,3 +1,4 @@
+```text
 ▲ [Internet Client Request] (Port 80)
 │
 └──▶ [Internet Gateway (IGW)]
@@ -21,3 +22,4 @@
                         ▼                                 ▼                                       ▼                                 ▼
            [AWS Public ECR Gallery]             [CloudWatch Logs]                       [AWS Secrets Manager]               [Target Scaling]
            (Pull Python Image Basis)           (Stream /ecs/flask-app)                 (Decoupled Sensitive Keys)           (Dynamic Max 4 Tasks)
+```
